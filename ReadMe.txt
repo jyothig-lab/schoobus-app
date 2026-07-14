@@ -1,10 +1,11 @@
-multi-container-app/
-
+schoolbus-app/
 │
 ├── app/
 │   ├── app.py
+│   ├── Dockerfile
 │   ├── requirements.txt
-│   └── Dockerfile
+│   └── templates/
+│       └── students.html
 │
 ├── nginx/
 │   ├── nginx.conf
